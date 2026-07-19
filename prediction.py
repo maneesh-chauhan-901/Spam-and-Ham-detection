@@ -1,7 +1,3 @@
-"""
-SMS Spam Detection System - Prediction Module
-This module loads the trained model and vectorizer, and provides the message prediction function.
-"""
 
 import os
 import numpy as np

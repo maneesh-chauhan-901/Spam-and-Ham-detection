@@ -37,23 +37,7 @@ except Exception:
     stop_words = set(stopwords.words("english"))
 
 def preprocess_text(text):
-    """
-    Cleans and preprocesses the input text for ML models.
-    
-    Processing Steps:
-    1. Convert text to lowercase.
-    2. Tokenize into words.
-    3. Filter out non-alphanumeric characters (removing punctuation).
-    4. Remove English stopwords.
-    5. Apply Porter Stemming.
-    6. Rejoin words into a single cleaned string.
-    
-    Args:
-        text (str): The raw text message.
-        
-    Returns:
-        str: The preprocessed text, or empty string if input is invalid/empty.
-    """
+
     if not isinstance(text, str) or not text.strip():
         return ""
     
